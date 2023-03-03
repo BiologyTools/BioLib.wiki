@@ -1,4 +1,5 @@
-'''
+```
+
 //First we initialize the OME library.
 BioImage.Initialize();
 
@@ -30,4 +31,4 @@ v.UpdateView();
 //Lets save the result
 
 BioImage.SaveFile("file","path");
-'''
+```
